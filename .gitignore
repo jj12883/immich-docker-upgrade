@@ -1,0 +1,11 @@
+# Local artefacts
+.env
+backups/
+logs/
+*.log
+
+# Synology metadata
+@eaDir/
+
+# macOS
+.DS_Store
